@@ -1,0 +1,231 @@
+--- a/internship-certificate.html
++++ b/internship-certificate.html
+@@ -117,7 +117,7 @@
+         <!-- DOB + UNIVERSITY -->
+         <div class="student-meta">
+ 
+-          <div>
++          <div id="birth-date-row" hidden>
+             Date of Birth:
+             <span id="date-of-birth"></span>
+           </div>
+@@ -365,10 +365,10 @@
+         intern.name;
+ 
+ 
+-      byId(
+-        "date-of-birth"
+-      ).textContent =
+-        intern.dateOfBirth;
++      const birthDate = intern.dateOfBirth || "";
++      byId("date-of-birth").textContent = birthDate;
++      byId("birth-date-row").hidden = !birthDate;
++      byId("birth-date-row").parentElement.hidden = !birthDate && !intern.university;
+ 
+ 
+       const universityElement =
+--- a/interns.json
++++ b/interns.json
+@@ -299,3 +299,201 @@
+     "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=amenehkianinezhad"
+-  }
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "October 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Clinical visit management (T7)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "mahsashariatinajafabadi",
++    "certificateId": "MTRK-INT-2026-MSN-014",
++    "name": "Mahsa Shariati Najafabadi",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=mahsashariatinajafabadi"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "October 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Prescription creation and lifecycle (T9)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "mahdiehsadataydamirshamsi",
++    "certificateId": "MTRK-INT-2026-MSM-015",
++    "name": "Mahdieh Sadat (Ayda) Mirshamsi",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=mahdiehsadataydamirshamsi"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "October 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Pharmacy staff management (T13)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "melikamirakhorli",
++    "certificateId": "MTRK-INT-2026-MM-016",
++    "name": "Melika Mirakhorli",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=melikamirakhorli"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "September 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Medication catalog management (T8)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "nasimnikzad",
++    "certificateId": "MTRK-INT-2026-NN-017",
++    "name": "Nasim Nikzad",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=nasimnikzad"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "October 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Patient allergies and medical conditions (T6)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "yasamansafari",
++    "certificateId": "MTRK-INT-2026-YS-018",
++    "name": "Yasaman Safari",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=yasamansafari"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "September 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Patient management (T1)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "yasminsuleyman",
++    "certificateId": "MTRK-INT-2026-YS-019",
++    "name": "Yasmin Suleyman",
++    "university": "Bahçeşehir University",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=yasminsuleyman"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "November 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Appointment booking and lifecycle (T5); authentication and role-based authorization (T12)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "mohaddesehakmali",
++    "certificateId": "MTRK-INT-2026-MA-020",
++    "name": "Mohaddeseh Akmali",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=mohaddesehakmali"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "September 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Doctor specialties and patient–doctor relationships (T3)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "parniasakhaei",
++    "certificateId": "MTRK-INT-2026-PS-021",
++    "name": "Parnia Sakhaei",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=parniasakhaei"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "October 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Doctor availability and schedule exceptions (T4); user account role management (T11)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "niloofarghaderpour",
++    "certificateId": "MTRK-INT-2026-NG-022",
++    "name": "Niloofar Ghaderpour",
++    "university": "Faculty of Dentistry, University of Oradea",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=niloofarghaderpour"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "October 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Pharmacy management and medication inventory (T10)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "shayestehsadatmosavi-medtrack-v2",
++    "certificateId": "MTRK-INT-2026-SSM-023",
++    "name": "Shayesteh Sadat Mosavi",
++    "university": "Hamburg University of Applied Sciences (HAW Hamburg)",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=shayestehsadatmosavi-medtrack-v2"
++  },
++  {
++    "program": "Backend Software Engineering Internship",
++    "project": "MedTrack v2",
++    "projectSubtitle": "Healthcare & Clinical Practice Management Backend",
++    "completionDate": "September 2026",
++    "status": "completed",
++    "supervisor": "Fatemeh Jafari",
++    "supervisorTitle": "Program Lead & Founder",
++    "competencies": [
++      "Doctor management (T2)",
++      "Collaborative development using Git and reviewed pull requests"
++    ],
++    "id": "nastaranseifollahi",
++    "certificateId": "MTRK-INT-2026-NS-024",
++    "name": "Nastaran Seifollahi",
++    "university": "",
++    "verificationUrl": "https://coderaahacademy.org/internship-certificate.html?id=nastaranseifollahi"
++  }
+ ]
