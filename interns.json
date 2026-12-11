@@ -307,8 +307,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Clinical visit management (T7)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built APIs to start clinical visits with or without appointments.",
+      "Enforced one visit per appointment and validated patient and doctor matches.",
+      "Added clinical notes, visit completion and cancellation, and lifecycle tests."
     ],
     "id": "mahsashariatinajafabadi",
     "certificateId": "MTRK-INT-2026-MSN-014",
@@ -325,8 +326,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Prescription creation and lifecycle (T9)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built draft prescriptions linked to clinical visits and editable medication items.",
+      "Validated medication availability and quantities before issuing prescriptions.",
+      "Recorded issuance, cancellation and status history; tested lifecycle rules."
     ],
     "id": "mahdiehsadataydamirshamsi",
     "certificateId": "MTRK-INT-2026-MSM-015",
@@ -343,8 +345,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Pharmacy staff management (T13)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built APIs to assign pharmacy staff, list memberships and change roles.",
+      "Prevented duplicate memberships and kept a history of ended assignments.",
+      "Tested role changes, active-member filters and historical lookups."
     ],
     "id": "melikamirakhorli",
     "certificateId": "MTRK-INT-2026-MM-016",
@@ -361,8 +364,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Medication catalog management (T8)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built medication catalog APIs for creation, lookup and updates.",
+      "Added generic and brand-name search, active filters and status changes.",
+      "Tested search, input validation and activation without deleting records."
     ],
     "id": "nasimnikzad",
     "certificateId": "MTRK-INT-2026-NN-017",
@@ -379,8 +383,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Patient allergies and medical conditions (T6)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built APIs to add, list and update patient allergies and conditions.",
+      "Added status filters and resolution without deleting patient records.",
+      "Tested validation, status changes and patient ownership checks."
     ],
     "id": "yasamansafari",
     "certificateId": "MTRK-INT-2026-YS-018",
@@ -397,8 +402,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Patient management (T1)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built APIs to register, retrieve and update patient profiles.",
+      "Linked personal and medical data without exposing database entities.",
+      "Validated unique medical record numbers and tested API error responses."
     ],
     "id": "yasminsuleyman",
     "certificateId": "MTRK-INT-2026-YS-019",
@@ -415,8 +421,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Appointment booking and lifecycle (T5); authentication and role-based authorization (T12)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built appointment booking with availability and overlap checks.",
+      "Recorded appointment status changes and cancellation reasons.",
+      "Added JWT login, role-based access and authenticated workflow actors."
     ],
     "id": "mohaddesehakmali",
     "certificateId": "MTRK-INT-2026-MA-020",
@@ -433,8 +440,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Doctor specialties and patient–doctor relationships (T3)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built APIs to assign doctor specialties and link patients with doctors.",
+      "Enforced one primary specialty per doctor and one active family doctor.",
+      "Preserved relationship history and tested duplicate assignments."
     ],
     "id": "parniasakhaei",
     "certificateId": "MTRK-INT-2026-PS-021",
@@ -451,8 +459,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Doctor availability and schedule exceptions (T4); user account role management (T11)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built recurring doctor availability and exceptions for dates such as leave.",
+      "Added account creation with BCrypt password hashing and account status controls.",
+      "Built role assignment and removal, with service and API tests."
     ],
     "id": "niloofarghaderpour",
     "certificateId": "MTRK-INT-2026-NG-022",
@@ -469,8 +478,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Pharmacy management and medication inventory (T10)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built pharmacy registration and inventory APIs with license validation.",
+      "Recorded stock adjustments and reasons; prevented negative stock.",
+      "Added reorder thresholds, low-stock queries and stock movement history."
     ],
     "id": "shayestehsadatmosavi-medtrack-v2",
     "certificateId": "MTRK-INT-2026-SSM-023",
@@ -487,8 +497,9 @@
     "supervisor": "Fatemeh Jafari",
     "supervisorTitle": "Program Lead & Founder",
     "competencies": [
-      "Doctor management (T2)",
-      "Collaborative development using Git and reviewed pull requests"
+      "Built APIs to register, list, update and deactivate doctor profiles.",
+      "Reused shared person records and validated unique medical licenses.",
+      "Tested registration, status changes and centralized API errors."
     ],
     "id": "nastaranseifollahi",
     "certificateId": "MTRK-INT-2026-NS-024",
