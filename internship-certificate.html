@@ -117,7 +117,7 @@
         <!-- DOB + UNIVERSITY -->
         <div class="student-meta">
 
-          <div>
+          <div id="birth-date-row" hidden>
             Date of Birth:
             <span id="date-of-birth"></span>
           </div>
@@ -365,10 +365,10 @@
         intern.name;
 
 
-      byId(
-        "date-of-birth"
-      ).textContent =
-        intern.dateOfBirth;
+      const birthDate = intern.dateOfBirth || "";
+      byId("date-of-birth").textContent = birthDate;
+      byId("birth-date-row").hidden = !birthDate;
+      byId("birth-date-row").parentElement.hidden = !birthDate && !intern.university;
 
 
       const universityElement =
